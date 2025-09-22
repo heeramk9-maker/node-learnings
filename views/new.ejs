@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create New Post</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <h1 class="logo">➕ Create a New Post</h1>
+        <a href="/posts" class="btn view-btn">← Back to Posts</a>
+    </header>
+
+    <main class="form-container fade-in">
+        <form action="/posts" method="POST" class="post-form">
+            <label for="username">Username</label>
+            <input id="username" name="username" placeholder="Enter your username" required />
+
+            <label for="content">Your Post</label>
+            <textarea id="content" name="content" placeholder="Write your thoughts..." required></textarea>
+
+            <button type="submit" class="btn primary-btn">🚀 Submit Post</button>
+        </form>
+    </main>
+</body>
+
+</html>

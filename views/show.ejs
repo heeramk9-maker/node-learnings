@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post in Detail</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <!-- Container -->
+    <div class="form-container">
+        <h2 class="title">✨ Post in Detail</h2>
+        <p class="subtitle">Post ID: <span class="highlight"><%= post.id %></span></p>
+
+        <!-- Post Card -->
+        <div class="post">
+            <h3 class="user">@<%= post.username %></h3>
+            <p class="content"><%= post.content %></p>
+        </div>
+
+        <!-- Back Button -->
+        <a href="/posts" class="btn view-btn">⬅ Back to Posts</a>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Post</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <div class="form-container">
+    <h2 class="title">✏️ Edit Your Post</h2>
+
+    <!-- Post Meta -->
+    <p class="subtitle">Post ID: <span class="highlight"><%= post.id %></span></p>
+    <p class="subtitle">Username: <span class="highlight">@<%= post.username %></span></p>
+
+    <!-- Edit Form -->
+    <form method="post" action="/posts/<%= post.id %>?_method=PATCH" class="post-form">
+      <label for="content" class="form-label">Update Content</label>
+      <textarea id="content" name="content" rows="8" required class="form-input"><%= post.content %></textarea>
+
+      <button class="btn submit-btn">💾 Save Changes</button>
+      <a href="/posts/<%= post.id %>" class="btn cancel-btn">Cancel</a>
+    </form>
+  </div>
+</body>
+
+</html>
